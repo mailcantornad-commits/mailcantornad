@@ -1,1 +1,1 @@
-{"$schema": "https://mintlify.com/docs.json", "theme": "mint", "name": "mailcantornad", "colors": {"primary": "#087864"}, "navigation": {"groups": [{"group": "Yazılar", "pages": ["index"]}]}}
+{"$schema": "https://mintlify.com/docs.json", "theme": "mint", "name": "mailcantornad", "colors": {"primary": "#087864"}, "navigation": {"groups": [{"group": "Yazılar", "pages": ["index", "dijital-varlikta-kalici-buyume-stratejileri-abd5a32459"]}]}}
